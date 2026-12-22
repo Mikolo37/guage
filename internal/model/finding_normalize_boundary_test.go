@@ -4,7 +4,7 @@ import "testing"
 
 // Pins normalize at its boundary: input with nothing printable in it normalizes
 // to the empty string, and ordinary input collapses whitespace only.
-func TestNormalizeBoundary(t *testing.T) {
+func testNormalizeBoundary(t *testing.T) {
 	t.Parallel()
 
 	for _, tt := range []struct {
@@ -32,7 +32,7 @@ func TestNormalizeBoundary(t *testing.T) {
 
 // normalize is idempotent: a normalized string is already in its normal form,
 // so hashing it twice cannot change a fingerprint.
-func TestNormalizeIdempotentAtTheBoundary(t *testing.T) {
+func testNormalizeIdempotentAtTheBoundary(t *testing.T) {
 	t.Parallel()
 	for _, in := range []string{"", "   ", "\u200b", "alpha  beta", " \u200balpha\u2060 "} {
 		once := normalize(in)

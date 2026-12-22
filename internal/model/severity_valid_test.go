@@ -8,7 +8,7 @@ import (
 
 // Pins Severity.Valid at the edges of the defined range: one step outside it on
 // either side is invalid, and every defined value is valid.
-func TestSeverityValidBoundary(t *testing.T) {
+func testSeverityValidBoundary(t *testing.T) {
 	t.Parallel()
 
 	for _, tt := range []struct {
@@ -34,7 +34,7 @@ func TestSeverityValidBoundary(t *testing.T) {
 // If a severity is ever added after SevHigh, Valid must grow with it. Walking
 // from the first defined value until Valid turns false finds the end of the
 // range, and that end must be where String stops naming values.
-func TestSeverityValidRangeEndsWhereStringStopsNaming(t *testing.T) {
+func testSeverityValidRangeEndsWhereStringStopsNaming(t *testing.T) {
 	t.Parallel()
 	for s := model.SevInfo; s < model.SevHigh+5; s++ {
 		if got, named := s.Valid(), s.String() != "unknown"; got != named {

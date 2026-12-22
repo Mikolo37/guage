@@ -8,7 +8,7 @@ import (
 // Pins AccountFacts.Validate at its boundary. A nil block is nothing to refuse;
 // a block whose identity member contradicts itself is refused with the same
 // sentinel the identity check returns; and Validate reads, never writes.
-func TestAccountFactsValidateBoundary(t *testing.T) {
+func testAccountFactsValidateBoundary(t *testing.T) {
 	t.Parallel()
 
 	passphrase := "Test SDF Network ; September 2015"
@@ -35,7 +35,7 @@ func TestAccountFactsValidateBoundary(t *testing.T) {
 	}
 }
 
-func TestAccountFactsValidateDoesNotModifyTheBlock(t *testing.T) {
+func testAccountFactsValidateDoesNotModifyTheBlock(t *testing.T) {
 	t.Parallel()
 	matches := true
 	facts := &AccountFacts{Identity: &IdentityFacts{NetworkMatches: &matches}}

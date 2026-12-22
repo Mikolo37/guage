@@ -78,4 +78,6 @@ func TestSeverityBounds(t *testing.T) {
 			}
 		}
 	})
+	t.Run("TestSeverityValidBoundary", testSeverityValidBoundary)
+	t.Run("TestSeverityValidRangeEndsWhereStringStopsNaming", testSeverityValidRangeEndsWhereStringStopsNaming)
 }
