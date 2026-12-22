@@ -235,6 +235,9 @@ backlog() {
     '7.147	type: test	area: model	test(main): pin parseConcurrency boundary behaviour' \
     '7.148	type: test	area: model	test(main): pin validFormat boundary behaviour' \
     '7.149	type: test	area: model	test(main): pin reportError boundary behaviour' \
+    '7.150	type: test	area: model	test(facts): pin Validate boundary behaviour at internal/model/facts.go:58' \
+    '7.151	type: test	area: model	test(finding): pin normalize boundary behaviour at internal/model/finding.go:68' \
+    '7.152	type: test	area: model	test(severity): pin Valid boundary behaviour at internal/model/severity.go:17' \
     'G1	type: test	area: rules	gate: every P0 requirement has passing tests' \
     'G2	type: test	area: rules	gate: every scenario has a fixture and expected findings' \
     'G3	type: test	area: cli	gate: fail-closed paths all exit non-zero' \
